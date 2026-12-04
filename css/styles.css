@@ -498,6 +498,19 @@ h2 {
   text-transform: uppercase;
 }
 
+.family-entry .video-credit {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.family-entry p.video-credit a {
+  display: inline;
+  min-height: 0;
+  font-family: inherit;
+  font-size: inherit;
+}
+
 .family-entry p a:not(.button) {
   display: inline-flex;
   align-items: center;
