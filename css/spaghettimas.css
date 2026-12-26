@@ -125,12 +125,18 @@
 }
 
 .kp-becky {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 1.6rem;
   margin-top: 1.4rem;
 }
 
+.kp-becky-photos {
+  display: contents;
+}
+
 .kp-becky > p {
+  order: -1;
   margin-top: 0;
 }
 
@@ -219,17 +225,29 @@
   }
 
   .kp-becky {
-    grid-template-columns: minmax(0, 1fr) 210px 230px;
+    display: flow-root;
+  }
+
+  .kp-becky-photos {
+    display: flex;
+    float: right;
+    align-items: flex-start;
     gap: 1.6rem;
-    align-items: start;
+    margin: 0 0 1rem 1.6rem;
+  }
+
+  .kp-becky > p + p {
+    margin-top: 0.9rem;
   }
 
   .kp-rebecca {
-    width: 100%;
+    width: 210px;
+    margin: 0;
   }
 
   .kp-births {
-    width: 100%;
+    width: 230px;
+    margin: 0;
   }
 }
 
