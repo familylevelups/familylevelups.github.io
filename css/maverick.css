@@ -1,0 +1,195 @@
+/* Maverick: uses the existing Family Level Ups colors and typography. */
+.mv-main { padding-top: 1.5rem; padding-bottom: 1rem; }
+.mv-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 1.75rem 1.25rem;
+  background: var(--amber);
+  color: var(--amber-ink);
+  border: 2px solid var(--stroke);
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+.mv-hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(3.4rem, 12vw, 6.8rem);
+  line-height: .95;
+  letter-spacing: -.045em;
+}
+.mv-hero p { max-width: 43rem; margin: 0; font-size: 1.2rem; line-height: 1.5; }
+.mv-hero-stars { display: none; }
+.mv-section { margin-top: 3.5rem; min-width: 0; }
+.mv-section-head {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  margin-bottom: 1.4rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--stroke);
+}
+.mv-number {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  padding: .2rem .4rem;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: .9rem;
+  font-weight: 500;
+}
+.mv-section h2 {
+  font-size: clamp(1.65rem, 6vw, 2.1rem);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.mv-photo {
+  margin: 0;
+  min-width: 0;
+  padding: 6px;
+  background: #fff;
+  border: 2px solid var(--stroke);
+  box-shadow: 4px 4px 0 var(--shadow);
+}
+.mv-photo picture, .mv-photo img { display: block; width: 100%; }
+.mv-photo img { height: auto; }
+.mv-gallery { display: grid; gap: 1rem; }
+.mv-three { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-right: 4px; }
+.mv-three > :first-child {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+.mv-text { margin: 1.5rem 0 0; font-size: 1.15rem; line-height: 1.65; }
+.mv-pair { display: grid; gap: 1.5rem; padding-right: 4px; }
+.mv-pair .mv-photo { width: 100%; max-width: 460px; margin-inline: auto; }
+.mv-pair .mv-text { margin: 0; }
+.mv-second { margin-top: 3rem; }
+.mv-finale {
+  padding: 1.25rem .9rem 1.75rem;
+  background: #241b17;
+  color: #fff8ec;
+  border: 2px solid var(--stroke);
+  border-top: 8px solid #e25b3a;
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+.mv-finale .mv-section-head { border-color: #796356; }
+.mv-finale .mv-number { background: var(--amber); color: var(--amber-ink); }
+.mv-finale h2 { color: var(--amber); }
+.mv-football { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mv-finale .mv-photo { box-shadow: 4px 4px 0 #e25b3a; }
+.mv-finale .mv-wide-text { text-align: center; max-width: 44rem; margin-inline: auto; }
+.mv-video { margin: 2.25rem auto 0; max-width: 460px; }
+.mv-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #000;
+  border: 3px solid var(--amber);
+  border-radius: .75rem;
+  box-shadow: 5px 5px 0 #e25b3a;
+}
+.mv-video figcaption {
+  margin-top: 1rem;
+  color: #f3e6d4;
+  font-size: .92rem;
+  line-height: 1.6;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.maverick-page .mv-video a,
+.maverick-page .mv-video a:visited { color: var(--amber); }
+.maverick-page .mv-video a:hover { color: #fff; }
+.mv-finale :focus-visible { outline-color: var(--amber); }
+.mv-closing {
+  margin-top: 3.5rem;
+  padding: 2rem 1.25rem;
+  text-align: center;
+  background: var(--amber);
+  color: var(--amber-ink);
+  border: 2px solid var(--stroke);
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+.mv-closing p {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+@media (min-width: 760px) {
+  .mv-main { padding-top: 2.5rem; }
+  .mv-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 3rem 3.25rem;
+  }
+  .mv-hero p { font-size: 1.55rem; line-height: 1.45; }
+  .mv-hero-stars {
+    display: grid;
+    flex: 0 0 190px;
+    grid-template-columns: 1fr 1fr;
+    place-items: center;
+    color: var(--accent-strong);
+    line-height: 1;
+  }
+  .mv-hero-stars span:first-child { grid-column: 1 / -1; font-size: 8rem; }
+  .mv-hero-stars span:nth-child(2) { font-size: 3.5rem; }
+  .mv-hero-stars span:nth-child(3) { font-size: 4.5rem; }
+  .mv-section { margin-top: 5rem; }
+  .mv-section-head { align-items: center; gap: 1rem; margin-bottom: 2rem; }
+  .mv-number { min-width: 3rem; min-height: 3rem; font-size: 1rem; }
+  .mv-section h2 { font-size: clamp(2rem, 3.3vw, 2.65rem); }
+  .mv-photo { padding: 8px; }
+  .mv-gallery { gap: 1.5rem; }
+  .mv-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mv-three > :first-child { grid-column: auto; }
+  .mv-text { font-size: 1.3rem; }
+  .mv-wide-text { max-width: 52rem; margin: 2rem auto 0; text-align: center; }
+  .mv-pair {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4rem;
+    align-items: center;
+    padding: 0 2rem;
+  }
+  .mv-pair .mv-photo { max-width: 460px; }
+  .mv-pair .mv-text {
+    padding: 1.5rem 0 1.5rem 1.75rem;
+    border-left: 5px solid var(--amber);
+    font-size: 1.45rem;
+    line-height: 1.55;
+  }
+  .mv-reverse .mv-photo { order: 2; }
+  .mv-second { margin-top: 4rem; }
+  .mv-finale { padding: 2.5rem 2.5rem 3rem; }
+  .mv-football { max-width: 650px; margin-inline: auto; gap: 2.5rem; }
+  .mv-video { max-width: 480px; margin-top: 3rem; }
+  .mv-closing { margin-top: 5rem; padding: 3.5rem 2rem; }
+}
+
+@media (max-width: 759px) {
+  .maverick-page .site-nav ul { gap: 0; }
+  .maverick-page .site-nav a { padding-inline: .4rem; font-size: .82rem; letter-spacing: 0; }
+  .mv-section h2 { font-size: 1.45rem; }
+  .mv-section-head { gap: .6rem; }
+  .mv-number { min-width: 2rem; min-height: 2rem; padding: .15rem .25rem; font-size: .78rem; }
+  .mv-text { text-wrap: pretty; }
+}
+@media (min-width: 760px) {
+  .mv-video { max-width: 440px; }
+  .mv-video figcaption {
+    width: 760px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+@media (min-width: 760px) and (max-width: 900px) {
+  .mv-video figcaption { width: 100%; left: auto; transform: none; }
+}
